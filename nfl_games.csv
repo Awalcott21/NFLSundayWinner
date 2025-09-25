@@ -1,0 +1,17 @@
+game_id,game_date_home,home_team_home,away_team_home,home_score_home,away_score_home,home_win,yards_gained_home,yards_gained_away,turnover_home,turnover_away
+1,2025-09-28,Steelers,Vikings,24,20,1,380,340,1,2
+2,2025-09-28,Bills,Saints,27,21,1,420,390,0,1
+3,2025-09-28,Titans,Texans,23,17,1,350,310,1,2
+4,2025-09-28,Chiefs,Broncos,21,24,0,320,380,2,1
+5,2025-09-28,Packers,Bears,17,21,0,300,350,3,0
+6,2025-09-28,Cowboys,Giants,28,14,1,450,280,0,2
+7,2025-09-28,Ravens,Browns,31,17,1,400,320,1,1
+8,2025-09-28,Eagles,Jets,20,24,0,340,370,2,1
+9,2025-09-21,Seahawks,49ers,28,21,1,425,365,1,0
+10,2025-09-21,Cardinals,Rams,24,27,0,320,410,2,1
+11,2025-09-21,Falcons,Panthers,31,17,1,380,290,0,2
+12,2025-09-21,Commanders,Dolphins,21,24,0,310,370,1,1
+13,2025-09-21,Lions,Colts,35,14,1,480,250,0,3
+14,2025-09-21,Patriots,Jaguars,17,20,0,280,340,2,1
+15,2025-09-21,Chargers,Raiders,28,17,1,420,310,1,2
+16,2025-09-21,Buccaneers,Bengals,24,27,0,360,390,1,0
